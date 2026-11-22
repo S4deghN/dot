@@ -62,6 +62,7 @@ for_window [class="Blueman-manager"] floating enable
 for_window [class="Pavucontrol"] floating enable
 for_window [class="Gpick"] floating enable
 for_window [class="Gnome-calculator"] floating enable
+for_window [class="Qalculate-qt"] floating enable
 for_window [class="VirtualBox"] floating enable
 for_window [class="Nitroge"] floating enable
 
@@ -263,8 +264,8 @@ bindsym $mod+s exec --no-startup-id i3-scratchpad-or-launch "st -n scratch" "scr
 for_window [instance="dict"] floating enable, resize set 1400 800, move position center
 bindsym $mod+Shift+w exec --no-startup-id "st -n dict -e dict"
 
-for_window [instance="mate-cal"] move scratchpad, scratchpad show
-bindsym $mod+c exec --no-startup-id i3-scratchpad-or-launch "mate-calc"
+for_window [instance="qalculate-qt"] move scratchpad, scratchpad show
+bindsym $mod+c exec --no-startup-id i3-scratchpad-or-launch "qalculate-qt"
 # bindsym $mod+c move absolute position center
 # bindsym $mod+c exec --no-startup-id i3-gmae-fullscreen
 
